@@ -1,0 +1,37 @@
+WEBVTT
+
+NOTE SubtitlesMovingApp — exemple VTT
+
+cue-1
+00:00:02.000 --> 00:00:05.000
+Welcome to SubtitlesMovingApp.
+
+cue-2
+00:00:06.500 --> 00:00:09.000
+This app uses FastVLM to intelligently
+position subtitle text.
+
+cue-3
+00:00:10.000 --> 00:00:13.500
+Drop your video and subtitle files,
+then run the AI analysis.
+
+cue-4
+00:00:15.000 --> 00:00:18.000
+FastVLM analyses each frame
+to identify clear regions.
+
+cue-5
+00:00:19.500 --> 00:00:23.000
+Subtitles are placed to avoid
+faces, hands, and key objects.
+
+cue-6
+00:00:25.000 --> 00:00:28.000
+Drag any subtitle to pin it
+at a custom position.
+
+cue-7
+00:00:30.000 --> 00:00:33.500
+Export the final video
+with composited subtitles.

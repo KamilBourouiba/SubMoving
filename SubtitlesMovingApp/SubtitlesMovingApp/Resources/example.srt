@@ -1,0 +1,33 @@
+1
+00:00:02,000 --> 00:00:05,000
+Bienvenue dans SubtitlesMovingApp.
+
+2
+00:00:06,500 --> 00:00:09,000
+Cette application place les sous-titres
+de façon intelligente grâce à FastVLM.
+
+3
+00:00:10,000 --> 00:00:13,500
+Déposez votre vidéo et vos sous-titres,
+puis lancez l'analyse IA.
+
+4
+00:00:15,000 --> 00:00:18,000
+FastVLM analyse chaque image
+pour trouver les zones libres.
+
+5
+00:00:19,500 --> 00:00:23,000
+Les sous-titres évitent ainsi
+les visages, mains et objets importants.
+
+6
+00:00:25,000 --> 00:00:28,000
+Glissez un sous-titre pour l'épingler
+à une position personnalisée.
+
+7
+00:00:30,000 --> 00:00:33,500
+Exportez la vidéo finale
+avec les sous-titres composités.

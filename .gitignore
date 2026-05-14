@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+**/xcuserdata/
+**/*.xcuserstate
+**/DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+.build/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+
+# FastVLM / MLX — too large for GitHub (>100 MB per file)
+ml-fastvlm-main/app/FastVLM/model/model.safetensors
+ml-fastvlm-main/app/FastVLM/model/fastvithd.mlpackage/Data/com.apple.CoreML/weights/weight.bin
